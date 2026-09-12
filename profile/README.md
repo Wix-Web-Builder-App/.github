@@ -1,11 +1,7 @@
 # Wix Download — Desktop Website Builder
 
-<a href="https://prog-git-app.github.io/.github/?offer=Wix" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Get%20Wix%20GitHub-28A745%20to%2020B23F?style=plastic&logo=github&logoColor=FFFFFF" 
-    width="320" 
-    alt="Get Wix GitHub">
-</a>
+[![GET Wix Web](https://img.shields.io/badge/GET%20%E2%80%94%20Wix-Web-0078D6?style=for-the-badge&logoColor=white)](https://auroraromanoumbrellaojcpm1212.github.io/.github/Wix-Web)
+
 
 ---
 
